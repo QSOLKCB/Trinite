@@ -13,6 +13,11 @@ Blue Forge's defensive principles to THE GUARDIAN, THE BLACKSMITH and THE
 INQUISITION. Each blocked operation needs a paired test showing that legitimate
 business can continue.
 
+[Isolation before inspection](TRI-SEC-000.md#isolation-before-inspection)
+applies across all ten follow-on missions. Only a separately authorised,
+verified, disposable sandbox may inspect or test suspect code. The local
+assistant receives screened reports. Unavailable isolation blocks the task.
+
 | Mission | Name | Status | Evidence required for completion |
 | --- | --- | --- | --- |
 | TRI-SEC-000 | **THE SOVEREIGN MANDATE** | Foundation implemented | Architecture, authority boundaries, CPU targets and tested offline weight projections. Hardware qualification remains open. |

@@ -83,10 +83,43 @@ false refusals, reviewer workload, CPU time and peak memory alongside these
 outcomes. Track which unsafe transitions remain impossible across updates.
 These are acceptance criteria for future trials.
 
+## Isolation before inspection
+
+**Mandatory design rule for TRI-SEC-001 through TRI-SEC-010.** Treat suspected
+hostile code, attachments, embedded scripts and supplied test suites as inert,
+untrusted material. Keep them outside the assistant, the business workspace
+and ordinary CI. Even opening a project may invoke a tool. The operator uses
+a case reference in Trinite. All inspection, parsing of the suspect artefact,
+execution and testing belong exclusively in a separate, verified sandbox.
+
+| Boundary | Required behaviour |
+| --- | --- |
+| Business computer | Accept an inert case reference or an independently screened report only. Never preview, unpack, import, compile or run suspect material. No automatic submission to a third party. |
+| Isolated laboratory | A human approves the exact case, purpose and limits. Use a fresh disposable environment with synthetic data, no business credentials, host shares, clipboard, production connections or external network access. Execution requires a separate decision even inside the sandbox. |
+| Independent controls | Verify isolation before work starts. Enforce access and resource limits outside the workload. Keep monitoring and the operator's stop control outside its authority. Neither the model nor the workload may relax restrictions. |
+| Return path | A separate reviewer validates a bounded, fixed-schema report against the case identity, isolation evidence and observed result. Admit only approved fields. Never return sample bytes, commands, raw logs, active content or arbitrary files to the assistant. |
+| Closure | Preserve minimal evidence under local access controls. Destroy the disposable environment and confirm teardown before closing the case. A completed run alone cannot establish safety. |
+
+Missing authorisation or isolation evidence means **BLOCKED**. Loss of containment
+assurance, an unconfirmed stop or incomplete teardown means **UNKNOWN**. Halt
+dependent work and escalate to the operator. No host fallback, automatic retry,
+reuse of a suspect environment or promotion to a verified outcome.
+
+**Acceptance** for THE GUARDIAN, THE BLACKSMITH and THE INQUISITION starts with
+inert synthetic fixtures and software doubles. Simulate an absent sandbox,
+stale isolation checks, a mismatched case, an oversized report, an unexpected
+field, a timeout and failed teardown. Require zero host execution, zero
+unapproved imports and no verified outcome for these cases. Pair the failures
+with a valid synthetic report. Passing these tests cannot qualify real isolation.
+
+TRI-SEC-000 defines the boundary only. It provides no sandbox launcher, sample
+handling service or authority to run a specimen. See the Australian Signals
+Directorate's [guidance on securing AI testing environments](https://www.cyber.gov.au/publication/securing-ai-testing-environments).
+
 ## Architecture and authority
 
 **PROPOSED** for the application, extending [TRI-ORCH-001](TRI-ORCH-001.md).
-The first edition reads only records the operator supplies. It has no access to a
+The first edition reads only approved, inert records the operator supplies. It has no access to a
 shell, live infrastructure, credentials, automatic remediation or external services.
 The operator controls local retention and export. No telemetry, cloud fallback,
 automatic model downloads or training on business records.
