@@ -9,7 +9,8 @@ Phases 1–4 implement the offline foundation, a frozen symbolic fixture, dense/
 | Document | Purpose |
 | --- | --- |
 | [TRI-SEC-000.md](TRI-SEC-000.md) | Sovereign security programme, read-only architecture and offline CPU planning tool |
-| [Mission register](ROADMAP.md#sovereign-security-programme) | THE SOVEREIGN MANDATE through THE SENTINEL, with completion criteria |
+| [Mission register](ROADMAP.md#sovereign-security-programme) | THE SOVEREIGN MANDATE through THE SENTINEL and the parallel investigation track |
+| [TRI-SEC-011.md](TRI-SEC-011.md) | THE INVESTIGATOR, a local incident timeline with a worked synthetic case |
 | [IDEA.md](IDEA.md) | Original brainstorming, preserved verbatim; questions are not decisions |
 | [INVARIANTS.md](INVARIANTS.md) | Openness, data, scientific, and runtime requirements |
 | [TRI-ORCH-001.md](TRI-ORCH-001.md) | Proposed local deterministic orchestrator, decision/teacher roles, trust boundaries and review gates; **docs-only** |

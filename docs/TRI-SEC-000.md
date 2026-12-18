@@ -85,7 +85,7 @@ These are acceptance criteria for future trials.
 
 ## Isolation before inspection
 
-**Mandatory design rule for TRI-SEC-001 through TRI-SEC-010.** Treat suspected
+**Mandatory design rule for TRI-SEC-001 through TRI-SEC-011.** Treat suspected
 hostile code, attachments, embedded scripts and supplied test suites as inert,
 untrusted material. Keep them outside the assistant, the business workspace
 and ordinary CI. Even opening a project may invoke a tool. The operator uses
@@ -209,6 +209,19 @@ state. Minimise retained content and require explicit opt-in for persistence.
 A digest identifies bytes. It cannot establish that the supplied inventory was
 complete or that a live machine changed. Preserve the [PROVENANCE](PROVENANCE.md)
 observer's independence.
+
+## Investigating a past incident
+
+[THE INVESTIGATOR](TRI-SEC-011.md) is a separate offline tool for comparing
+screened accounts after an incident. Preserve disagreements and missing records
+for review. Never infer a cause from timestamp order. The first version links
+each discrepancy to the supplied records. The proposed HERESY-GEOM study
+would examine explicitly evidenced relationships between actions.
+
+THE GUARDIAN should later test the Shadow Guard principle described in
+[HERESY-SEC](https://github.com/QSOLKCB/HERESY-SEC/blob/451b201d9bc83c810298557f93eff0a880422d9e/docs/HERESY_GEOM.md).
+A tripped guard stays closed until explicit rearm and fresh validation.
+An uneventful interval or a reassuring model answer cannot clear it.
 
 ## Research boundaries
 

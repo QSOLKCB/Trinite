@@ -14,7 +14,7 @@ INQUISITION. Each blocked operation needs a paired test showing that legitimate
 business can continue.
 
 [Isolation before inspection](TRI-SEC-000.md#isolation-before-inspection)
-applies across all ten follow-on missions. Only a separately authorised,
+applies across all follow-on missions. Only a separately authorised,
 verified, disposable sandbox may inspect or test suspect code. The local
 assistant receives screened reports. Unavailable isolation blocks the task.
 
@@ -32,7 +32,15 @@ assistant receives screened reports. Unavailable isolation blocks the task.
 | TRI-SEC-009 | **THE INQUISITION** | Planned | Conduct an independent, blinded evaluation on locked families. Report unsupported conclusions, false reassurance, transfer, abstention and performance by host. |
 | TRI-SEC-010 | **THE SENTINEL** | Planned | Demonstrate the complete read-only workflow offline, from a supplied record to a human-reviewed report. Verify local data control, reproducible checks and visible limitations. |
 
-Start with [the overlap example](TRI-SEC-000.md#a-decision-the-system-must-handle)
+### Parallel post-incident work
+
+| Mission | Name | Status | Evidence required for completion |
+| --- | --- | --- | --- |
+| TRI-SEC-011 | **THE INVESTIGATOR** | Offline prototype | [Reconstruct a timeline](TRI-SEC-011.md) from screened case summaries. Preserve contradictory claims, trace them to sources and identify gaps and time reversals. Independent case review and real-world qualification remain open. |
+
+This tool can be tested independently of the assistant. The planned HERESY-GEOM
+comparison requires a separate research protocol. For the main sequence,
+start with [the overlap example](TRI-SEC-000.md#a-decision-the-system-must-handle)
 for THE ACCOUNTANT. Use the full mission name in issues and receipts. Older
 references to TRI-SEC-001 describe [SQLite hardening in PR #145](https://github.com/QSOLKCB/Trinite/pull/145),
 a separate completed change.

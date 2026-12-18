@@ -11,9 +11,11 @@
 
 Trinite is an Australian, CPU-first research project exploring how small, inspectable models can help businesses understand their own security records offline. The goal is a read-only assistant that explains the evidence, checks calculations independently and asks for missing facts.
 
-**[TRI-SEC-000 — THE SOVEREIGN MANDATE](docs/TRI-SEC-000.md)** defines the architecture and includes an offline tool for estimating raw weight storage. The [eleven-mission roadmap](docs/ROADMAP.md#sovereign-security-programme) starts with that foundation and ends with THE SENTINEL. The security assistant and hardware trials are planned.
+**[TRI-SEC-000 — THE SOVEREIGN MANDATE](docs/TRI-SEC-000.md)** defines the architecture and includes an offline tool for estimating raw weight storage. The [roadmap](docs/ROADMAP.md#sovereign-security-programme) covers the path to THE SENTINEL and a parallel post-incident tool. The security assistant and hardware trials are planned.
 
 [Winning without fighting](docs/TRI-SEC-000.md#winning-without-fighting) is the design principle behind the defence. A supplier report can describe a successful backup restore. It can never sign off on its own claim. [Suspect code stays in an isolated sandbox](docs/TRI-SEC-000.md#isolation-before-inspection) under the proposed architecture. Trinite receives only screened reports.
+
+**[THE INVESTIGATOR](docs/TRI-SEC-011.md)** is available as an offline prototype. Try the synthetic case to see two accounts of a backup restore side by side, identify a missing record and trace each claim to its source.
 
 The native workbench compares dense, ternary and four-state decoders with exact synthetic tasks, measured geometry, checkpoint replay and [PROVENANCE](docs/PROVENANCE.md). Its [8 billion parameter ceiling](docs/MODEL-SIZE-POLICY.md) applies to future designs. The current decoder supports up to 5 million parameters.
 
