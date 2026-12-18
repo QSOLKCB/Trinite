@@ -83,11 +83,12 @@ human review, even if all lists of discrepancies are empty.
 
 ## HERESY-SEC research connection
 
-[HERESY-SEC's source lineage](https://github.com/QSOLKCB/HERESY-SEC/blob/451b201d9bc83c810298557f93eff0a880422d9e/docs/SOURCE_LINEAGE.md)
-credits **DeltaKingZero / Dr. John Robitaille** for the independent **HERESY-GEOM**
-architecture. The [project notice](https://github.com/QSOLKCB/HERESY-SEC/blob/451b201d9bc83c810298557f93eff0a880422d9e/NOTICE.md)
-separately credits **3n0ch** for the parallel Forman resolution package.
-This is an architectural reference with no endorsement or affiliation implied.
+QSOL-IMC credits **Dr. John Robitaille (Dr. J)** for both the independent
+**HERESY-GEOM** architecture and the parallel Forman resolution package.
+The original credits are preserved in HERESY-SEC's
+[source lineage](https://github.com/QSOLKCB/HERESY-SEC/blob/451b201d9bc83c810298557f93eff0a880422d9e/docs/SOURCE_LINEAGE.md)
+and [project notice](https://github.com/QSOLKCB/HERESY-SEC/blob/451b201d9bc83c810298557f93eff0a880422d9e/NOTICE.md).
+This architectural acknowledgement implies no certification or endorsement.
 
 The prototype adopts the idea that a reviewer should be able to locate the
 observations behind a discrepancy. Follow the event and source references to
