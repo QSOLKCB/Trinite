@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 344" width="1280" height="344" role="img" aria-labelledby="title desc">
+  <title id="title">Trinite • Sovereign security research</title>
+  <desc id="desc">A faceted shield bearing the Southern Cross sits among circuit traces. QSOL-IMC Australia. CPU-first, offline, independently verified evidence.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".24">
+      <stop stop-color="#091522"/><stop offset="1" stop-color="#082931"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#159c98" stop-opacity=".55"/><stop offset="1" stop-color="#128083" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ice" x2=".35" y2="1">
+      <stop stop-color="#d3fff5"/><stop offset=".55" stop-color="#52e5cd"/><stop offset="1" stop-color="#1aa69d"/>
+    </linearGradient>
+    <linearGradient id="ocean" x2="1" y2="1">
+      <stop stop-color="#158a8d"/><stop offset=".65" stop-color="#103e50"/><stop offset="1" stop-color="#091424"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#83e1e3" opacity=".23"/>
+    </pattern>
+    <path id="star" d="M0-10 2-4 8-6 4-1 10 2 4 3 4 9 0 5-4 9-4 3-10 2-4-1-8-6-2-4Z"/>
+    <g id="traces" fill="none" stroke="currentColor" stroke-width="1.6">
+      <path d="M102-57h43l36-36h73m-146 55h57l22-22h78M110-17h77l21-21h53M108 0h154M108 18h44l38 38h71M97 37h38l58 58h66M80 55h44l68 68h40"/>
+      <circle cx="145" cy="-57" r="3"/><circle cx="187" cy="-17" r="3"/><circle cx="190" cy="56" r="3"/><circle cx="232" cy="123" r="3"/>
+    </g>
+  </defs>
+  <rect width="1280" height="344" rx="16" fill="url(#night)"/>
+  <rect x="15" y="15" width="1250" height="314" rx="8" fill="url(#grid)"/>
+  <g transform="translate(1016 172)">
+    <circle r="260" fill="url(#aura)"/>
+    <g color="#48ceca" opacity=".38">
+      <use href="#traces"/><use href="#traces" transform="scale(-1 1)"/>
+    </g>
+    <g fill="none" stroke="#6adfcf">
+      <circle r="153" opacity=".38" stroke-dasharray="1 6" stroke-width="5"/>
+      <circle r="141" opacity=".36"/>
+      <circle r="127" opacity=".2"/>
+      <path d="M-168 0h30M138 0h30M0-163v26M0 137v26" stroke="#f9b164" stroke-width="3"/>
+      <path d="M-128-82a152 152 0 0 1 53-50M128 82a152 152 0 0 1-53 50" stroke-width="3"/>
+    </g>
+    <!-- Three shield facets surround a recessed Southern Cross. -->
+    <path d="M0-124 112-82 105 19Q95 81 0 135Q-95 81-105 19L-112-82Z" fill="#061827" stroke="#398a92" stroke-width="2"/>
+    <path d="M-100-75 0-112 100-75 75-56 0-84-75-56Z" fill="url(#ice)"/>
+    <path d="M-100-67-77-49-72 12Q-68 50-4 90V119Q-87 69-94 16Z" fill="url(#ice)"/>
+    <path d="M100-67 77-49 72 12Q68 50 4 90V119Q87 69 94 16Z" fill="#ffad60"/>
+    <path d="M0-76 69-50 64 11Q60 45 0 83Q-60 45-64 11L-69-50Z" fill="url(#ocean)"/>
+    <path d="M0-76 69-50 0 83Z" fill="#09253a" opacity=".6"/>
+    <path d="M-69-50 0 83 69-50Z" fill="none" stroke="#83fff1" opacity=".32"/>
+    <g fill="#edfffb">
+      <use href="#star" x="-5" y="-48"/><use href="#star" x="-41" y="-8"/>
+      <use href="#star" x="37" y="-20"/><use href="#star" x="-5" y="42"/>
+      <path d="M17 0 19 5 24 5 20 9 22 14 17 11 12 14 14 9 10 5 15 5Z" fill="#ffbd75"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M66 59h38" stroke="#ffaf64" stroke-width="5"/>
+    <text x="121" y="66" fill="#ffb66f" font-size="21" font-weight="bold" letter-spacing="4">QSOL-IMC  /  AUSTRALIA</text>
+    <!-- Geometric lettering keeps the wordmark independent of installed fonts. -->
+    <g transform="translate(66 99)" fill="#f1faf7" fill-rule="evenodd" aria-label="TRINITE">
+      <path id="T" d="M0 0h92v20H57v78H35V20H0Z"/>
+      <path d="M111 0h72l18 18v34l-16 16 21 30h-27l-20-30h-26v30h-22Zm22 20v28h40l6-6V26l-6-6Z"/>
+      <path id="I" d="M226 0h23v98h-23Z"/>
+      <path d="M275 0h23l54 63V0h22v98h-23l-54-63v63h-22Z"/>
+      <use href="#I" x="174"/><use href="#T" x="444"/>
+      <path d="M555 0h85v20h-63v19h55v19h-55v20h63v20h-85Z"/>
+    </g>
+    <text x="65" y="251" font-size="36" font-weight="bold" fill="#70e7d6" letter-spacing="1">Sovereign security research</text>
+    <text x="66" y="300" font-size="22" fill="#c2d8e1" letter-spacing="1.4">CPU-first  ·  Offline reasoning  ·  Independent verification</text>
+  </g>
+</svg>
