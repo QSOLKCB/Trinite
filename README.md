@@ -13,6 +13,8 @@ Trinite is an Australian, CPU-first research project exploring how small, inspec
 
 **[TRI-SEC-000 — THE SOVEREIGN MANDATE](docs/TRI-SEC-000.md)** defines the architecture and includes an offline tool for estimating raw weight storage. The [eleven-mission roadmap](docs/ROADMAP.md#sovereign-security-programme) starts with that foundation and ends with THE SENTINEL. The security assistant and hardware trials are planned.
 
+[Winning without fighting](docs/TRI-SEC-000.md#winning-without-fighting) is the design principle behind the defence. A supplier report can describe a successful backup restore. It can never sign off on its own claim.
+
 The native workbench compares dense, ternary and four-state decoders with exact synthetic tasks, measured geometry, checkpoint replay and [PROVENANCE](docs/PROVENANCE.md). Its [8 billion parameter ceiling](docs/MODEL-SIZE-POLICY.md) applies to future designs. The current decoder supports up to 5 million parameters.
 
 ## Research status

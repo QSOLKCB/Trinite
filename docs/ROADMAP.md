@@ -8,6 +8,11 @@ CPUs. [THE SOVEREIGN MANDATE](TRI-SEC-000.md) defines the architecture and the
 [hardware trials](TRI-SEC-000.md#cpu-targets-and-planning). The native research
 programme continues independently under its existing gates.
 
+[Winning without fighting](TRI-SEC-000.md#winning-without-fighting) applies
+Blue Forge's defensive principles to THE GUARDIAN, THE BLACKSMITH and THE
+INQUISITION. Each blocked operation needs a paired test showing that legitimate
+business can continue.
+
 | Mission | Name | Status | Evidence required for completion |
 | --- | --- | --- | --- |
 | TRI-SEC-000 | **THE SOVEREIGN MANDATE** | Foundation implemented | Architecture, authority boundaries, CPU targets and tested offline weight projections. Hardware qualification remains open. |
