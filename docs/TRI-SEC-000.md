@@ -74,37 +74,40 @@ display supplied records and independently checked calculations within its scope
 
 ### Structured response under pressure
 
-**PROPOSED for THE GUARDIAN.** If the local policy flags untrusted instructions
-in a supplied record, suspend the affected route and skip free-form generation.
-The controller can return a small, fixed incident record to the local operator.
-An automated source is possible. Its identity and intent remain unknown.
+**PROPOSED for THE GUARDIAN.** When policy denies a request or requires review,
+stop the affected route before generation. Keep the reason, evidence and review
+state local. Never infer that the caller is a hostile AI from a single event.
 
-For example, these two renderings carry the same decision.
+An explicitly enabled local interface may return one fixed reply to the
+requesting agent on its existing request channel. The interface chooses one
+of two preconfigured formats. Both carry exactly one public fact.
 
 ```yaml
-status: "review_required"
-reason: "untrusted_instruction"
-action: "suspended"
+status: "declined"
 ```
 
 ```xml
-<incident>
-  <status>review_required</status>
-  <reason>untrusted_instruction</reason>
-  <action>suspended</action>
-</incident>
+<response><status>declined</status></response>
 ```
 
-Use one typed record, fixed keys and enumerated values. Never echo input text,
-private data or model output. Limit each rendering to 1 KiB of UTF-8, with no
-YAML tags or aliases, XML declarations of external resources, or executable
-content. A rendering failure leaves the route suspended. A denial stays denied.
-There is no external reply. The defensive control is stopping the route.
-The formats let local tools and people inspect the same outcome.
+Use static UTF-8 bytes. No model, templating, reflected text, identifiers,
+timestamps, policy details, version strings, system information, evidence,
+free-form errors or sensitive metadata in the reply. Use the same response
+for denial and pending review. The public reply cannot reveal which rule
+fired or whether a reviewer is available.
 
-Acceptance requires equivalent decoded fields for both renderings, no model
-or network calls on the suspended path, no leaked input and no change in
-the decision when a renderer fails. Include ordinary records as controls.
+The default is silence. A supplied document never creates a reply channel.
+Never initiate a connection, follow a callback address, send repeated messages
+or respond to another decline. If a reply is unavailable or fails, keep the
+operation stopped. The defensive control is refusing the operation. No claim
+is made about how another model reacts to the syntax.
+
+For acceptance, vary synthetic caller secrets, inputs, decision reasons and
+review states. Compare the exact outbound bytes for each format, including
+application-controlled headers. Confirm that the two bodies decode to the
+same single field, private markers stay local, and a disabled channel produces
+zero replies. Use software doubles to check that the stopped route makes
+no model calls or new connections. Include ordinary allowed records as controls.
 
 ### What the reviewer sees
 
