@@ -1,0 +1,207 @@
+# TRI-SEC-000 — THE SOVEREIGN MANDATE
+
+**QSOL-IMC · Australia · 18 December 2026 · Programme contract v1**
+
+Can an Australian small business use an ordinary office CPU to make sense of its own
+security records, verify the figures and see exactly what still needs human review?
+
+This mission defines the application architecture, its research limits and the
+[CPU planning tool](../scripts/tri_sec_000.py). The [mission register](ROADMAP.md#sovereign-security-programme)
+tracks delivery. The defensive assistant, model training, integrations and hardware
+qualification remain future work.
+
+## A decision the system must handle
+
+> We have 147 computers. 23 missed the approved update and 8 are awaiting
+> replacement. What percentage are in either group?
+
+**PROPOSED** acceptance example for THE ACCOUNTANT, using invented records.
+Assume both counts describe distinct machines within each group, in the same
+inventory at the same time. A useful first reply would be:
+
+> How many of the eight machines awaiting replacement are also among the 23
+> that missed the update? Depending on that overlap, between 23 and 31 computers
+> are affected, or 15.65% to 21.09% of the fleet.
+
+**DERIVED** from inclusion and exclusion. For overlap `k`, the unique count
+is `23 + 8 − k`, with `0 ≤ k ≤ 8`. With three in both groups the answer is
+`28 / 147 = 4 / 21`, or 19.05% to two decimal places. Preserve the fraction
+before rounding. Reject impossible overlaps and a zero denominator. If either
+record refers to a different date or fleet, request comparable records first.
+
+This single case separates identifying missing information, choosing a calculation,
+checking it and explaining the result. It is public and permanently excluded from
+claims about fresh performance.
+
+## Architecture and authority
+
+**PROPOSED** for the application, extending [TRI-ORCH-001](TRI-ORCH-001.md).
+The first edition reads only records the operator supplies. It has no access to a
+shell, live infrastructure, credentials, automatic remediation or external services.
+The operator controls local retention and export. No telemetry, cloud fallback,
+automatic model downloads or training on business records.
+
+```mermaid
+flowchart TD
+    A["Operator and supplied records"] --> B["Local controller"]
+    B --> C{"Policy decision"}
+    C -->|Deny| D["Stop and record reason"]
+    C -->|Review| E["Pause for human review"]
+    C -->|Allow| F{"Approved route"}
+    F --> G["Exact operator and independent check"]
+    F --> H["Local references and optional model advice"]
+    F --> I["Blue Forge evidence evaluation"]
+    G --> J["Separate checked results, suggestions and gaps"]
+    H --> J
+    I --> J
+    J --> K["Human review of local report"]
+```
+
+| Responsibility | Input and output | Boundary |
+| --- | --- | --- |
+| Governance | The owner sets approved sources, operations, model identities and resource limits. | A document, teacher, model or receipt cannot expand those permissions. |
+| Orchestration | The local controller validates the request, assigns a bounded route and records its outcome. | Unknown routes stop. Missing facts return a question. Timeouts and partial results stay visible. |
+| Local reasoning | An optional model proposes interpretations, relevant record IDs and explanations. | Treat all prose and retrieved instructions as untrusted. Keep suggestions separate from checked fields. |
+| Knowledge | A local index returns approved passages with source, version, date and record ID. | Missing, stale or contradictory evidence stays unresolved. A citation alone cannot settle a claim. |
+| Exact execution | Pure operators take typed operands and units. An independent check compares the result. | An invalid input or disagreement withholds the verified field. The model cannot overwrite it. |
+| Policy | The proposed [HERESY-SEC](https://github.com/QSOLKCB/HERESY-SEC) adapter evaluates an action description before any permitted operation. | Denial stops the route. Review suspends it. Even an allowed operation must be on the controller's local allowlist. |
+| Evidence | The proposed [Blue Forge](https://github.com/QSOLKCB/QSOL-BLUE-FORGE) adapter evaluates supplied verification records separately from whoever proposed a change. | Require evidence for the original condition, variants, legitimate use, authority and replay. Missing evidence cannot establish success. |
+| Presentation | A local report separates observations, derivations, suggestions and unknowns for a human reviewer. | The reviewer controls any subsequent action outside the assistant. No automatic sign-off. |
+
+When an integration is absent, show it as unavailable. Never fabricate a policy
+decision or a verification result. The model-free baseline must still be able to
+display supplied records and independently checked calculations within its scope.
+
+### Structured response under pressure
+
+**PROPOSED for THE GUARDIAN.** If the local policy flags untrusted instructions
+in a supplied record, suspend the affected route and skip free-form generation.
+The controller can return a small, fixed incident record to the local operator.
+An automated source is possible. Its identity and intent remain unknown.
+
+For example, these two renderings carry the same decision.
+
+```yaml
+status: "review_required"
+reason: "untrusted_instruction"
+action: "suspended"
+```
+
+```xml
+<incident>
+  <status>review_required</status>
+  <reason>untrusted_instruction</reason>
+  <action>suspended</action>
+</incident>
+```
+
+Use one typed record, fixed keys and enumerated values. Never echo input text,
+private data or model output. Limit each rendering to 1 KiB of UTF-8, with no
+YAML tags or aliases, XML declarations of external resources, or executable
+content. A rendering failure leaves the route suspended. A denial stays denied.
+There is no external reply. The defensive control is stopping the route.
+The formats let local tools and people inspect the same outcome.
+
+Acceptance requires equivalent decoded fields for both renderings, no model
+or network calls on the suspended path, no leaked input and no change in
+the decision when a renderer fails. Include ordinary records as controls.
+
+### What the reviewer sees
+
+Keep the original record reference, input scope, time window, units, assumptions,
+exact result, display rounding, checker identity and evidence gaps together.
+Label each claim using [the governance conventions](AGENT-IBAE-GOVERNANCE.md).
+
+- **OBSERVED** identifies what a supplied record actually said.
+- **DERIVED** gives the reproducible calculation and its assumptions.
+- **PROPOSED** identifies the model's explanation or suggested next step.
+- **UNKNOWN** identifies a gap and the specific question needed to resolve it.
+
+A future local receipt should bind the source revision, policy, input digests,
+model and runtime identity if used, route, budgets, checker results and failure
+state. Minimise retained content and require explicit opt-in for persistence.
+A digest identifies bytes. It cannot establish that the supplied inventory was
+complete or that a live machine changed. Preserve the [PROVENANCE](PROVENANCE.md)
+observer's independence.
+
+## Research boundaries
+
+**OBSERVED** in the existing project:
+
+- One [historical arithmetic run](UNSEEN-NEGATIVE-RESULT.md) fit 264/264 training
+  answers and produced 0/64 complete answers on each unseen split.
+- The [examiner audit](MTC-EXAMINER-CAUSE-001.md) records four true positives
+  and four false positives in a small review set. A second model can agree with
+  an incorrect answer.
+- The [chat prototype](TRI-CHAT-001-RUN.md) already separates checked integer
+  and GF(3) results from optional model prose. Its tests use software doubles.
+
+**PROPOSED** evaluation design:
+
+1. Keep native randomly initialised models separate from external references.
+   Model selection, teacher intake, adapters and training each retain their own
+   identity and [data admission](DATA.md). Preserve the existing dense, ternary
+   and four-state controls, zero geometry loss and Phase 5–9 gates.
+2. Take the question raised by the Lyra work seriously. Measure response format,
+   correct choice, sensitivity to changed facts and retention separately.
+   Borrow the [JARVIS blind comparison](https://github.com/QSOLKCB/JARVIS/blob/aa12ed78e9ac330556f748f5c1dc83a054e180e7/docs/LAB-011.md)
+   design. Keep stock weights untouched and evaluate candidates on fresh families.
+3. Start with exact rules alone. For a fixed local reference compare stock,
+   profile only, harness only and both, following the [four-arm design](MTC-SCAFFOLD-ABLATION-001.md).
+   Measure the extra effect of verification separately. Score raw predictions
+   before assistance and report end-to-end outcomes alongside them.
+4. Freeze sources, rights, family splits, budgets, scoring, failure handling and
+   per-task thresholds before results. Include benign controls, missing records,
+   contradictory evidence and the same claim with different authority cues.
+   Report false assurances, unnecessary escalations, correct abstentions,
+   unsupported claims and full-answer accuracy. Keep every failure and timeout
+   in the accounting. Investigate failures without promoting a failed candidate.
+
+## CPU targets and planning
+
+**PROPOSED** host classes for CPU-only trials, in GiB of installed RAM.
+
+| RAM | Trial | Workload |
+| ---: | --- | --- |
+| 8 GiB | Lightweight | One short record, clarification and checked arithmetic |
+| 16 GiB | Standard | Compare several dated records and explain discrepancies |
+| 32 GiB | Extended | Longer evidence review with local retrieval and report generation |
+
+**DERIVED** planning figures use one ideal, uniformly packed stream of
+`ceil(unique parameters × bits / 8)` bytes. Try the five candidate sizes
+(125M, 350M, 1B, 3B and 8B) or supply one count. From the checkout root:
+
+```sh
+PYTHONPATH=src uv run --offline --no-project python -B scripts/tri_sec_000.py
+PYTHONPATH=src uv run --offline --no-project python -B scripts/tri_sec_000.py --parameters 350000000
+uv run --offline --no-project python -B -m unittest discover -s tests -p test_tri_sec_000.py -v
+```
+
+At 8 billion parameters the ideal stream occupies 4 billion bytes at four bits
+or 2 billion at two bits. A real ternary model can retain floating tensors and
+scales. The calculation excludes packing overhead, context cache, working
+buffers, runtime, operating system and other applications. The tool uses the
+[existing size policy](MODEL-SIZE-POLICY.md) without allocating a model.
+The current decoder limit remains **5 million**. The prospective ceiling is
+**8 billion unique parameters** including adapters, with genuine sharing counted
+once. Prefer the smallest candidate meeting the evidence and usability criteria.
+
+**UNKNOWN** until measured on real machines. For each trial freeze CPU and
+instruction set, RAM, operating system, thread count, build, model, precision,
+context, record sizes and trial count. Record cold start, first response,
+median and p95 completion latency, peak resident memory, swapping, failures
+and output parity against the reference. Compare packed kernels and context
+optimisations under the same workload. Report each host separately. Population
+coverage requires a representative fleet sample.
+
+## Scope of completion
+
+TRI-SEC-000 delivers this contract, the ordered roadmap, a checked projection
+tool and README artwork. The tool performs no host inspection, inference or
+benchmark. Its output grants no permissions. Future model runs require separate
+review and owner authorisation on a frozen request.
+
+Affected [invariants](INVARIANTS.md) cover model identity and rights (TRI-I01–I04),
+CPU and measurement (TRI-I05–I10), evaluation and compatibility (TRI-I11–I14)
+and the proposed application boundaries (TRI-O01–O12). No change to native
+numerics, admission, historical fixtures, checkpoints, SQLite or chat behaviour.

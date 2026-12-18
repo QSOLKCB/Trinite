@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="Trinite project logo" src="docs/assets/trinite.jpeg" width="400">
+  <img alt="Trinite — Sovereign security research by QSOL-IMC Australia" src="docs/assets/trinite-sovereign.svg" width="100%">
 </p>
 
 <p align="center">
@@ -9,12 +9,11 @@
   <a href="LICENSE"><img alt="License: MPL-2.0" src="https://img.shields.io/badge/license-MPL--2.0-blue"></a>
 </p>
 
-<p align="center">
-  <strong>Inspectable, CPU-first neural research.</strong><br>
-  Small dense, ternary and four-state decoders · exact synthetic curricula · reproducible training and evidence · measured geometry
-</p>
+Trinite is an Australian, CPU-first research project exploring how small, inspectable models can help businesses understand their own security records offline. The goal is a read-only assistant that explains the evidence, checks calculations independently and asks for missing facts.
 
-Trinite is an open research workbench for asking what small, fully inspectable models **actually learn**. It keeps native numerical computation, admitted data, frozen protocols, checkpoint replay and [PROVENANCE](docs/PROVENANCE.md) evidence separate from claims about reasoning or deployment.
+**[TRI-SEC-000 — THE SOVEREIGN MANDATE](docs/TRI-SEC-000.md)** defines the architecture and includes an offline tool for estimating raw weight storage. The [eleven-mission roadmap](docs/ROADMAP.md#sovereign-security-programme) starts with that foundation and ends with THE SENTINEL. The security assistant and hardware trials are planned.
+
+The native workbench compares dense, ternary and four-state decoders with exact synthetic tasks, measured geometry, checkpoint replay and [PROVENANCE](docs/PROVENANCE.md). Its [8 billion parameter ceiling](docs/MODEL-SIZE-POLICY.md) applies to future designs. The current decoder supports up to 5 million parameters.
 
 ## Research status
 

@@ -1,5 +1,37 @@
 # Roadmap
 
+## Sovereign security programme
+
+**18 December 2026 · QSOL-IMC Australia.** Develop a read-only, offline assistant
+that helps Australian businesses interpret their own security records on ordinary
+CPUs. [THE SOVEREIGN MANDATE](TRI-SEC-000.md) defines the architecture and the
+[hardware trials](TRI-SEC-000.md#cpu-targets-and-planning). The native research
+programme continues independently under its existing gates.
+
+| Mission | Name | Status | Evidence required for completion |
+| --- | --- | --- | --- |
+| TRI-SEC-000 | **THE SOVEREIGN MANDATE** | Foundation implemented | Architecture, authority boundaries, CPU targets and tested offline weight projections. Hardware qualification remains open. |
+| TRI-SEC-001 | **THE ACCOUNTANT** | Planned | Delegate exact arithmetic and units to checked operators. Test overlap, missing operands, rounding, zero denominators and conflicting results against an independent oracle. |
+| TRI-SEC-002 | **THE LOGICIAN** | Planned | Track assumptions and contradictions across records. Test entailment, counterexamples and insufficient information on unseen families. |
+| TRI-SEC-003 | **THE EXAMINER** | Planned | Independently check proposed answers. Measure false agreement, uncertainty and sensitivity to authority cues using paired true and false claims. |
+| TRI-SEC-004 | **THE LIBRARIAN** | Planned | Retrieve approved local material with dated citations. Test offline operation and correct handling of missing, stale and conflicting sources. |
+| TRI-SEC-005 | **THE APPRENTICE** | Planned | Build an admitted specialist curriculum. Compare small native models, external references and isolated adapters on fresh reasoning, retention and plain-English tasks. |
+| TRI-SEC-006 | **THE GUARDIAN** | Planned | Integrate HERESY-SEC for policy decisions. Stop denied or uncertain requests. Verify [equivalent local YAML and XML incident reports](TRI-SEC-000.md#structured-response-under-pressure) without echoing input or contacting its source. |
+| TRI-SEC-007 | **THE BLACKSMITH** | Planned | Evaluate supplied Blue Forge verification records. Require independent evidence, preserved legitimate behaviour and reproducible regression checks. |
+| TRI-SEC-008 | **THE SILICON DIET** | Planned | Compare packed CPU inference with the reference. Publish parity, memory and latency results on the 8, 16 and 32 GiB trial hosts, including failed runs. |
+| TRI-SEC-009 | **THE INQUISITION** | Planned | Conduct an independent, blinded evaluation on locked families. Report unsupported conclusions, false reassurance, transfer, abstention and performance by host. |
+| TRI-SEC-010 | **THE SENTINEL** | Planned | Demonstrate the complete read-only workflow offline, from a supplied record to a human-reviewed report. Verify local data control, reproducible checks and visible limitations. |
+
+Start with [the overlap example](TRI-SEC-000.md#a-decision-the-system-must-handle)
+for THE ACCOUNTANT. Use the full mission name in issues and receipts. Older
+references to TRI-SEC-001 describe [SQLite hardening in PR #145](https://github.com/QSOLKCB/Trinite/pull/145),
+a separate completed change.
+
+Each row describes an engineering or evaluation deliverable. A negative study can
+complete an investigation while leaving the capability unproven. Future training,
+deployment and release decisions remain separate. Dated entries below preserve
+their original scope and status at the time of writing.
+
 ## MTC-HERETIC-001 — surgical authority-conditioned false-agreement pilot (10 November 2026)
 
 **ADDITIVE OFFLINE PILOT, NOT MODEL EXECUTION:** [MTC-HERETIC-001](MTC-HERETIC-001.md) introduces a balanced exposed truth × formal-language probe bank, independent Python scoring and an *optional* Heretic 2.x custom scorer adapter. The goal is to distinguish mathematical false agreement under fake proofs and synthetic authority cues from ordinary courtesy, correction or appropriate refusal. No default Heretic refusal suppression, new model install, weight modification, training rights admission, archive resealing, release or merge is authorized here. Future Heretic ARA execution, safety-preservation evaluation and new locked data are separate reviewed, owner-authorized phases; merged teacher recruitment and 2×2 Modelfile/harness ablation remain independent.
